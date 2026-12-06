@@ -11,12 +11,12 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="xunit.v3" Version="4.0.2" />
-    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.248.1071" />
+    <PackageReference Include="SilverAssertions.ApacheLicenseForever" Version="1.0.335.145" />
   </ItemGroup>
 
   <ItemGroup>
     <!-- Tests are a desktop consumer and select their device backend explicitly. -->
-    <PackageReference Include="CodeBrix.Audio.MitLicenseForever" Version="1.0.283.1382" />
+    <PackageReference Include="CodeBrix.Audio.MitLicenseForever" Version="1.0.340.1106" />
     <ProjectReference Include="..\..\src\CodeBrix.Audio.Opus\CodeBrix.Audio.Opus.csproj" />
   </ItemGroup>
 
